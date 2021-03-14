@@ -119,3 +119,7 @@ You can try visiting the site in your browser, if everything is set up correctly
 - **Password:** password
 
 You can also edit the `config/fortify.php` file and uncomment `Features::registration()` on line `135` to enable user registration on the site, however, do note that this means anyone can make an account, users created through the registration form are regular users and won't have access to the control panel, however, they can upload images, files, and text snippets through the API using ShareX.
+
+---
+
+Now that the media server should've been setup you can check out the [setting up ShareX guide](https://github.com/Senither/ShareX-Media-Server/wiki/Setting-up-ShareX) to learn how to setup ShareX so that it can properly talk to the media server.
