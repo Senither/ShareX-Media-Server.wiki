@@ -49,8 +49,8 @@ Next we'll need to make sure that the application can read all the required file
     chmod -R 775 storage
     chmod -R 775 bootstrap/cache
 
-    chown -R www-data:ww-data storage
-    chown -R www-data:ww-data bootstrap/cache
+    chown -R www-data:www-data storage
+    chown -R www-data:www-data bootstrap/cache
 
 Now we'll need to set up our cronjobs for the application, this will allow the app to run tasks like the cleanup task outside of the users request, so we can ensure files are deleted when they should be, this can be done by setting up a cronjob to run the `artisan schedule:run` command, start by opening the crontab file.
 
