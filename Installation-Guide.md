@@ -13,7 +13,7 @@ Throughout this guide you'll learn how to install the app using Git, [Composer](
 - [Yarn](https://yarnpkg.com/)
 - [Composer](https://getcomposer.org/)
 - Node >= v10.15
-- PHP >= v7.3
+- PHP >= v7.4
   - BCMath PHP Extension
   - Ctype PHP Extension
   - JSON PHP Extension
