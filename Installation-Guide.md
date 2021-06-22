@@ -24,6 +24,14 @@ Throughout this guide you'll learn how to install the app using Git, [Composer](
   - XML PHP Extension
   - GD PHP Extension
 
+> If you're new to web hosting and unsure of how to set up the prerequisites you can use one of the guides below to help you get started.
+>
+> LAMP Stack (**L**inux, **A**pache2, **M**ySQL, **P**HP)
+> https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-20-04
+>
+> LEMP Stack (**L**inux, **E**ginx, **M**ySQL, **P**HP)
+> https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-20-04
+
 ### Installing Laravel
 
 The app utilizes [Composer](https://getcomposer.org/) for installing the PHP dependencies, and [Yarn](https://yarnpkg.com/) for installing the node dependencies, to get started you'll first need to clone down the repository.
