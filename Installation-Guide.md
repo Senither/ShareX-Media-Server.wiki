@@ -29,7 +29,7 @@ Throughout this guide you'll learn how to install the app using Git, [Composer](
 > LAMP Stack (**L**inux, **A**pache2, **M**ySQL, **P**HP)
 > https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-20-04
 >
-> LEMP Stack (**L**inux, **E**ginx, **M**ySQL, **P**HP)
+> LEMP Stack (**L**inux, Nginx (**E**ngine-X), **M**ySQL, **P**HP)
 > https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-20-04
 
 ### Installing Laravel
