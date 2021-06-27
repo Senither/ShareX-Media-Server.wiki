@@ -6,11 +6,13 @@
 -   [Creating Custom ShareX Uploader](#creating-custom-sharex-uploader)
     -   [Response Page Example](#response-page-example)
     -   [Image Request Example](#image-request-example)
-    -   [Text & Files Request Example](#text--files-request-example)
+    -   [Text Request Example](#text--request-example)
+    -   [File Request Example](#file-request-example)
     -   [URLs Request Example](#urls-request-example)
 -   [Importing ShareX Requests](#importing-sharex-requests)
     -   [Images](#images)
-    -   [Text & Files](#text--files)
+    -   [Texts](#texts)
+    -   [Files](#files)
     -   [URLs](#urls)
 
 ### Creating API Token
@@ -45,7 +47,11 @@ It should all look something like this.
 
 ![ShareX Media Server - Image request example](https://eu-cdn.senither.com/sharex-media-server/custom-uploader-images.png 'ShareX Media Server - Image request example')
 
-#### Text & Files Request Example
+#### File Request Example
+
+![ShareX Media Server - Text & Files request example](https://eu-cdn.senither.com/sharex-media-server/custom-uploader-files.png 'ShareX Media Server - Text & Files request example')
+
+#### Text Request Example
 
 ![ShareX Media Server - Text & Files request example](https://eu-cdn.senither.com/sharex-media-server/custom-uploader-text-and-files.png 'ShareX Media Server - Text & Files request example')
 
@@ -78,7 +84,7 @@ Another option for quickly setting up ShareX to work with the media server is to
 }
 ```
 
-#### Text & Files
+#### Texts
 
 ```json
 {
@@ -87,6 +93,25 @@ Another option for quickly setting up ShareX to work with the media server is to
   "DestinationType": "TextUploader, FileUploader",
   "RequestMethod": "POST",
   "RequestURL": "http://sharex-media-server.local/api/texts",
+  "Headers": {
+    "Authorization": "Bearer <your API token goes here>",
+    "Accept": "application/json"
+  },
+  "Body": "MultipartFormData",
+  "FileFormName": "file",
+  "URL": "$json:resource_url$"
+}
+```
+
+#### Files
+
+```json
+{
+  "Version": "13.1.0",
+  "Name": "Local - File uploads",
+  "DestinationType": "FileUploader",
+  "RequestMethod": "POST",
+  "RequestURL": "http://sharex-media-server.local/api/files",
   "Headers": {
     "Authorization": "Bearer <your API token goes here>",
     "Accept": "application/json"
