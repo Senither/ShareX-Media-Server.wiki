@@ -52,13 +52,15 @@ We're now ready to migrate our database, this will create all the tables require
 
     php artisan migrate
 
-Next we'll need to make sure that the application can read all the required files, and write to the places where files will be generated later when the app is in-use, the easiest way to do this is by setting the storage and bootstrap cache directories to permission level 775 and changing the ownership of the files with the account that runs our webserver.
+Next, we'll need to make sure that the application can read all the required files, and write to the places where files will be generated later when the app is in-use, the easiest way to do this is by setting the storage and bootstrap cache directories to permission level 775 and changing the ownership of the files with the account that runs our webserver.
 
     chmod -R 775 storage
     chmod -R 775 bootstrap/cache
 
     chown -R www-data:www-data storage
     chown -R www-data:www-data bootstrap/cache
+
+> **Hint:** If you're planning on sharing files via services like Discord and you'd like to have the file preview embed inside the Discord client you need to set up a link with the storage directory, this can be done by running `php artisan storage:link`.
 
 Now we'll need to set up our cronjobs for the application, this will allow the app to run tasks like the cleanup task outside of the users request, so we can ensure files are deleted when they should be, this can be done by setting up a cronjob to run the `artisan schedule:run` command, start by opening the crontab file.
 
