@@ -51,6 +51,8 @@ It should all look something like this.
 
 ![ShareX Media Server - Text & Files request example](https://eu-cdn.senither.com/sharex-media-server/custom-uploader-files.png 'ShareX Media Server - Text & Files request example')
 
+> If you don't want to link to the resource information page after uploading files via ShareX, you can instead change `$json:resource_url$` to  `$json:preview_url$` under the *"Parse response"* section, which will point to the preview URL instead.
+
 #### Text Request Example
 
 ![ShareX Media Server - Text & Files request example](https://eu-cdn.senither.com/sharex-media-server/custom-uploader-text-and-files.png 'ShareX Media Server - Text & Files request example')
@@ -121,6 +123,8 @@ Another option for quickly setting up ShareX to work with the media server is to
   "URL": "$json:resource_url$"
 }
 ```
+
+> If you don't want to link to the resource information page after uploading files via ShareX, you can instead change `"$json:resource_url$"` to  `"$json:preview_url$"`, which will point to the preview URL instead.
 
 #### URLs
 
